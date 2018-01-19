@@ -44,8 +44,4 @@
 
 <p style="text-align:justify"><span style="color:#000000">Ch&uacute;c c&aacute;c bạn lu&ocirc;n thật nhiều sức khỏe v&agrave; hạnh ph&uacute;c trong cuộc sống.</span></p>
 
-<p style="text-align:justify"><span style="color:#000000">Xem th&ecirc;m:</span></p>
 
-<ul>
-	<li style="text-align:justify"><a href="http://tradayminhkhoa.vn/tra-day-thao-duoc-quy-tu-rung-tay-nguyen/" target="_blank"><span style="color:#e74c3c">Tr&agrave; d&acirc;y thảo dược qu&yacute; từ rừng T&acirc;y Nguy&ecirc;n</span></a></li>
-</ul>
